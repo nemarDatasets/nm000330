@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Leelakittisin2025: Sit-to-stand / stand-to-sit transition motor imagery dataset",
-  "description": "A BIDS re-release of an EEG dataset targeting sit-to-stand and stand-to-sit transitions during motor execution and motor imagery. It includes 22 healthy participants recorded over two sessions each with 60-channel EEG, 2 EOG channels and EMG at a 1200 Hz sampling rate. The dataset supports study of neural activation patterns and brain-computer interface decoding of lower-limb postural transitions.",
-  "methods_description": "EEG was recorded at 1200 Hz from 60 scalp channels (10-05 montage), plus 2 EOG and 6 EMG channels, with trigger codes on a stim channel. Participants performed sit-to-stand and stand-to-sit transitions under motor execution and motor imagery conditions, with two rounds of 10 trials per task per session and a 4 s trial duration.",
+  "description": "EEG dataset targeting sit-to-stand and stand-to-sit transitions during motor execution and motor imagery in 22 healthy participants. Recordings include 60-channel EEG, 2 EOG channels and 6 EMG channels, sampled at 1200 Hz over two sessions per subject. This BIDS re-release was produced via MOABB and supports research on neural activation patterns during postural transitions for brain-computer interfaces.",
+  "methods_description": "Participants performed sit-to-stand and stand-to-sit transitions under motor execution and motor imagery conditions. Each session included two rounds of 10 trials per task. 60-channel EEG (10-05 montage), EOG and EMG were recorded at 1200 Hz, with trigger codes marking transition and rest events.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -83,19 +83,21 @@
       "term": "EEG"
     },
     {
-      "term": "Motor Imagery"
+      "term": "motor imagery"
     },
     {
       "term": "sit-to-stand"
-    },
-    {
-      "term": "stand-to-sit"
     },
     {
       "term": "motor execution"
     },
     {
       "term": "brain-computer interface"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -135,6 +137,7 @@
   ],
   "formats": [
     ".edf",
+    ".html",
     ".json",
     ".mat",
     ".md",
@@ -142,5 +145,5 @@
     ".yaml",
     ".yml"
   ],
-  "source_hash": "286835c59206b9026e810133cee884cd2f6cee074abb8c41ebf40f2835e4b8b8"
+  "source_hash": "9fa32c2358e89007f43b5f4eb7965263635cd706420604b1500b1275bf8f960a"
 }
