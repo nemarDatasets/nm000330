@@ -31,10 +31,12 @@
   ],
   "SourceDatasets": [
     {
-      "DOI": "10.5281/zenodo.20348444"
+      "DOI": "10.5281/zenodo.20348444",
+      "Version": "1"
     },
     {
-      "DOI": "doi:10.5281/zenodo.20348444"
+      "DOI": "10.5281/zenodo.20348444",
+      "Version": "1"
     }
   ],
   "PublicationYear": 2025,
